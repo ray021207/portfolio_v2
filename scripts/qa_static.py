@@ -201,6 +201,24 @@ for file in [ROOT / "assets/beyond-spin.js", ROOT / "assets/coverflow-work.js"]:
     else:
         ISSUES.append(f"JavaScript file missing: {file.name}")
 
+# Externship case study: source PDFs must exist and be linked locally.
+extern_case = ROOT / "projects" / "wayfair-agents.html"
+if not extern_case.is_file():
+    ISSUES.append("Missing Externship case-study page")
+else:
+    extern_html = extern_case.read_text("utf-8")
+    for source in ["trend-report.pdf", "content-strategy.pdf"]:
+        location = ROOT / "assets/evidence/wayfair" / source
+        if not location.is_file() or f"../assets/evidence/wayfair/{source}" not in extern_html:
+            ISSUES.append(f"Externship report asset missing or unlinked: {source}")
+    if "not a production Wayfair deployment" not in extern_html:
+        ISSUES.append("Externship scope caveat is missing")
+vision_file = ROOT / "projects/vision.html"
+if vision_file.is_file() and 'href="wayfair-agents.html"' not in vision_file.read_text("utf-8"):
+    ISSUES.append("Applied AI category does not link the externship case study")
+if 'href="projects/wayfair-agents.html"' not in home:
+    ISSUES.append("Journey does not link the externship case study")
+
 # Four-card, single-viewport Work explorer — no extra full-screen introduction.
 work_index = ROOT / "projects" / "index.html"
 if work_index.is_file():
