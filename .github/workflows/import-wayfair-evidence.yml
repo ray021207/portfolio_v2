@@ -1,0 +1,34 @@
+name: Import Wayfair externship evidence
+on:
+  push:
+    paths:
+      - '.github/workflows/import-wayfair-evidence.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch exact uploaded original report PDFs
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p assets/evidence/wayfair
+          curl -fLSs --retry 4 --retry-all-errors 'https://d2ol7oe51mr4n9.cloudfront.net/user_3MJElhErczOSvirV6TlCxTMn1ir/2c2ed2a1-4d59-464d-aac5-c3f73a10e58a.pdf' -o assets/evidence/wayfair/trend-report.pdf
+          curl -fLSs --retry 4 --retry-all-errors 'https://d2ol7oe51mr4n9.cloudfront.net/user_3MJElhErczOSvirV6TlCxTMn1ir/9b7c3871-0084-4d8b-93be-bf2ec1a116b3.pdf' -o assets/evidence/wayfair/content-strategy.pdf
+          echo '461dc3235aa198cdebced0a0f994fba3f3f789b72c7c29d453fce97994159a72  assets/evidence/wayfair/trend-report.pdf' | sha256sum -c -
+          echo 'b14c2a8f0314194aa136457b7f41253c88f0366775a6d1efa04cf9fd70bd971c  assets/evidence/wayfair/content-strategy.pdf' | sha256sum -c -
+      - name: Commit verified source reports
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/evidence/wayfair/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Add original Extern reports from provided source files'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
