@@ -1,0 +1,27 @@
+/* Wayfair / Extern — a restrained, evidence-first extension of the existing case study style. */
+.agent-flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin:27px 0 23px}
+.agent-flow>div{background:#e6ece1;border:1px solid #bfd0bb;border-radius:8px;padding:16px 12px;min-width:0;position:relative}
+.agent-flow>div:not(:last-child)::after{content:"→";position:absolute;right:-11px;top:45%;z-index:2;color:#a57b4c;background:#e6ece1;padding:2px 3px;border-radius:3px}
+.agent-flow span,.dashboard-specimens span,.doc-index{font:10px/1.4 var(--font-mono);letter-spacing:.045em;color:#9b7549;display:block;margin-bottom:10px}
+.agent-flow strong{display:block;font:400 21px/1.15 var(--font-serif);color:#214636;letter-spacing:-.035em;margin-bottom:8px}
+.agent-flow small{display:block;color:#526f5b;font:11px/1.48 var(--font-sans)}
+.wayfair-doc-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:28px 0}
+.wayfair-doc-grid article{display:flex;flex-direction:column;gap:8px;padding:17px;border:1px solid #bfd0bb;border-radius:10px;background:#f4f1e8}
+.wayfair-doc-grid h3{font:400 25px/1.12 var(--font-serif);color:#254b39;letter-spacing:-.04em;margin:0}
+.evidence-content .wayfair-doc-grid p{font-size:12px;line-height:1.65;margin:0;color:#4c6653}
+.evidence-content .wayfair-doc-grid .doc-insight{border-top:1px solid #c5d1be;padding-top:10px;margin-top:4px;color:#506c57}
+.wayfair-doc-grid a,.doc-pending{display:inline-block;margin-top:auto;padding-top:12px;font:10px/1.6 var(--font-mono);letter-spacing:.03em;color:#386d4f}
+.wayfair-doc-grid a:hover{color:#a17b50}
+.doc-pending{color:#768579}
+.comparison-chart{background:#e9eee3;border:1px solid #c4d1c0;padding:23px;border-radius:10px;margin:25px 0 22px}
+.comparison-row{display:grid;grid-template-columns:82px minmax(0,1fr) 75px;align-items:center;gap:14px;margin:0 0 16px;font:12px var(--font-sans);color:#315a43}
+.comparison-row strong{font:600 14px var(--font-mono);text-align:right}
+.comparison-track{height:15px;border-radius:20px;background:#cad7c8;overflow:hidden}
+.comparison-track>span{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#315a48,#b79465)}
+.evidence-content .comparison-caption{font:10px/1.6 var(--font-mono);color:#597460;margin:11px 0 0}
+.dashboard-specimens{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px;margin:18px 0 24px}
+.dashboard-specimens>div{border-left:2px solid #aa8b60;padding:8px 12px;background:#f0eee4}
+.dashboard-specimens strong{font:400 19px/1.2 var(--font-serif);display:block;color:#244d39;margin-bottom:8px}
+.evidence-content .dashboard-specimens p{font:12px/1.5 var(--font-sans);margin:0;color:#597162}
+@media(max-width:1050px){.agent-flow,.wayfair-doc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dashboard-specimens{grid-template-columns:1fr}}
+@media(max-width:650px){.agent-flow,.wayfair-doc-grid{grid-template-columns:1fr}.agent-flow>div::after{display:none}.comparison-row{grid-template-columns:66px minmax(0,1fr) 69px;gap:8px;font-size:11px}.comparison-row strong{font-size:11px}}
