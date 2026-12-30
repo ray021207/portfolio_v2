@@ -1,0 +1,15 @@
+/* Monark / HECOS: readable achievements within the existing Journey design. */
+.journey-card--hecos .journey-subtitle{margin-bottom:13px!important}
+.journey-achievements{margin:0;padding:0;list-style:none;counter-reset:hecos-points;display:grid;gap:12px}
+.journey-achievements li{counter-increment:hecos-points;position:relative;padding-left:31px;color:#415e50;font:13px/1.63 var(--font-sans)}
+.journey-achievements li::before{content:"0" counter(hecos-points);position:absolute;left:0;top:3px;color:#a17c51;font:10px/1.5 var(--font-mono);letter-spacing:.02em}
+.journey-achievements strong{color:#1d4636;font-weight:700}
+.journey-achievements b{color:#285d49;font-weight:700}
+.journey-achievements li+li{padding-top:11px;border-top:1px solid #d4d8ca}
+.journey-achievements li+li::before{top:14px}
+.journey-case-link{display:inline-flex;align-items:center;justify-content:space-between;gap:12px;width:100%;margin-top:19px;padding:12px 14px;border:1px solid #8fa993;border-radius:7px;text-decoration:none;color:#234c3a;background:#e0e8d9;font:600 11px/1.5 var(--font-mono);transition:background .2s,border-color .2s}
+.journey-case-link:hover,.journey-case-link:focus-visible{background:#d1e2d2;border-color:#5d8269}
+.journey-case-link span{font:20px/1 var(--font-serif);color:#946c42}
+.journey-card .journey-status-note{font:10px/1.55 var(--font-mono)!important;color:#718175!important;margin:11px 0 0!important}
+@media(max-width:650px){.journey-achievements li{font-size:12px;line-height:1.7}.journey-case-link{font-size:10px}}
+@media(prefers-reduced-motion:reduce){.journey-case-link{transition:none}}
