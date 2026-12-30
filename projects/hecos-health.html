@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102d25">
+<title>HECOS — Clinician-Guided AI Wellness Platform | Reshma Panibhate (Ray)</title>
+<meta name="description" content="An evidence-first case study of a full-stack clinic wellness platform, clinician-reviewed AI plans, AWS infrastructure and controlled performance benchmarks.">
+<link rel="stylesheet" href="../assets/site-v3.css?v=4">
+<link rel="stylesheet" href="../assets/site-refinement.css?v=3">
+<link rel="stylesheet" href="../assets/evidence-pages.css?v=8">
+<link rel="stylesheet" href="../assets/hecos-case.css?v=1">
+<script defer src="../assets/site-v3.js?v=2"></script>
+</head>
+<body>
+<a class="skip" href="#case-study">Skip to case study</a>
+<header class="site-nav"><div class="nav-inner">
+<a class="nav-brand" href="../index.html">Reshma Panibhate <em>(Ray)</em></a>
+<button class="menu-toggle" type="button" aria-controls="site-links" aria-expanded="false">Menu ☰</button>
+<nav class="nav-links" id="site-links" aria-label="Main navigation">
+<a href="../index.html">Home</a><a href="index.html">All work</a><a href="../index.html#experience">Journey</a><a class="nav-cta" href="../index.html#contact">Let's talk ↗</a>
+</nav></div></header>
+<main>
+<section class="evidence-hero">
+<div class="container">
+<div class="evidence-topnav"><a href="health.html">← Healthcare, CV &amp; AI</a><span>PROJECT NOTE / HEALTHCARE</span></div>
+<p class="eyebrow">Full-stack engineering · AI systems · cloud infrastructure</p>
+<h1>Care plans need<br><em>more than an AI draft.</em></h1>
+<p class="evidence-lead">HECOS is a clinician-guided clinic wellness platform with separate portals for care teams and patients. I built its full-stack workflows, AI plan-drafting and review pipeline, and AWS infrastructure—and measured performance improvements with synthetic data.</p>
+<div class="evidence-tag-row">
+<span class="evidence-tag">Monark Health · Jun 2026–Present</span>
+<span class="evidence-tag">React · Node.js · PostgreSQL</span>
+<span class="evidence-tag">AWS · Claude · Clinician in the loop</span>
+</div>
+</div></section>
+<section class="evidence-stats" aria-label="Platform and measured performance facts"><div class="container evidence-stats-grid">
+<div class="evidence-stat"><strong>53</strong><span>API ENDPOINTS</span></div>
+<div class="evidence-stat"><strong>14</strong><span>DATABASE MODELS</span></div>
+<div class="evidence-stat"><strong>79%</strong><span>LOWER PATIENT-LIST API LATENCY · TEST</span></div>
+<div class="evidence-stat"><strong>91%</strong><span>LOWER OFFLINE-SYNC LATENCY · TEST</span></div>
+</div></section>
+<div class="evidence-stage" id="case-study"><div class="container evidence-layout">
+<aside class="evidence-sidebar">
+<dl class="evidence-meta"><dt>Role / dates</dt><dd>Full-Stack AI Engineer · June 2026–Present</dd></dl>
+<dl class="evidence-meta"><dt>Client</dt><dd>Monark Health · HECOS / Health Tracker (one engagement)</dd></dl>
+<dl class="evidence-meta"><dt>Stack</dt><dd>React, TypeScript, Node.js, Express, PostgreSQL, Prisma, Claude, AWS CDK, ECS Fargate, RDS, CloudFront, Bedrock, Docker</dd></dl>
+<dl class="evidence-meta"><dt>Status</dt><dd>Engineering / controlled testing. No production patient rollout established; BAA acceptance pending.</dd></dl>
+<a href="../index.html#monark-health">← Return to professional Journey</a>
+<a href="health.html">← Other healthcare work</a>
+</aside>
+<article class="evidence-content">
+<section class="reveal"><h2>01 / Two portals, one care workflow</h2>
+<p>Clinic staff needed a way to develop individualized health plans while giving patients a simple place to track diet, exercise and progress. I engineered two React frontends—a clinician/admin portal and a patient web app—backed by a TypeScript, Node.js, Express and PostgreSQL service.</p>
+<p>The system spans <strong>53 API endpoints</strong> and <strong>14 database models</strong>, using Prisma to organize the clinician, patient and care-plan workflows. This work covers the connected product, not separate “Monark Health” and “Health Tracker” engagements.</p>
+<div class="hecos-architecture" aria-label="System structure">
+<div><span>CLINICIAN PORTAL</span><strong>Review and approve</strong><small>Profiles · care plans · tracking</small></div>
+<div><span>APPLICATION API</span><strong>Express + Prisma</strong><small>53 endpoints · 14 models</small></div>
+<div><span>PATIENT PORTAL</span><strong>Track and follow</strong><small>Activities · daily logs · offline sync</small></div>
+</div>
+</section>
+<section class="reveal"><h2>02 / AI generates a draft. Clinicians make the decision.</h2>
+<p>HECOS uses Claude to draft personalized <strong>90-day diet and exercise plans</strong>. The generation path combines structured constraints and rule-based checks with a second AI review. The resulting draft is intended for explicit clinician approval before any patient access.</p>
+<div class="hecos-pipeline" aria-label="Safety and clinician review process">
+<div><span>01 / INPUT</span><strong>Clinical profile &amp; constraints</strong></div>
+<div><span>02 / DRAFT</span><strong>Claude plan generation</strong></div>
+<div><span>03 / VERIFY</span><strong>Rules and second AI review</strong></div>
+<div><span>04 / DECIDE</span><strong>Clinician approval</strong></div>
+</div>
+<p>A previously recorded full-plan test still contained a day that failed a safety check. That is why this portfolio describes the workflow as a <em>drafting and review pipeline</em>—not an already validated clinical care-plan engine.</p>
+</section>
+<section class="reveal"><h2>03 / Measured performance, with the test conditions attached</h2>
+<p>To evaluate performance changes, the old and updated API versions were tested side by side against the <strong>same synthetic database</strong>—200 simulated patients, 90 days of logs, and <strong>30 measured runs per version</strong>. These are controlled local API timings, not production patient usage or end-to-end browser latency.</p>
+<div class="hecos-benchmarks" aria-label="Old and new measured response times in milliseconds">
+<div class="hecos-benchmark"><div class="hecos-benchmark-top"><strong>Patient-list API</strong><span>79% lower median latency</span></div>
+<div class="hecos-bar"><span>Previous · 80.1 ms</span><i style="--bar:100%"></i></div>
+<div class="hecos-bar hecos-bar--after"><span>Updated · 16.5 ms</span><i style="--bar:20.6%"></i></div>
+</div>
+<div class="hecos-benchmark"><div class="hecos-benchmark-top"><strong>90-day offline synchronization</strong><span>91% lower median latency</span></div>
+<div class="hecos-bar"><span>Previous · 228 ms</span><i style="--bar:100%"></i></div>
+<div class="hecos-bar hecos-bar--after"><span>Updated · 20.5 ms</span><i style="--bar:9%"></i></div></div>
+</div>
+<div class="hecos-metrics">
+<div><strong>180 → 2</strong><span>DATABASE QUERIES PER SYNC</span></div>
+<div><strong>206 → 105 KB</strong><span>INITIAL CLINICIAN JS DOWNLOAD</span></div>
+<div><strong>5 → 0</strong><span>KNOWN PRODUCTION DEPENDENCY VULNERABILITIES</span></div>
+</div>
+<p>The API improvements came from reducing unnecessary database work and batching offline synchronization. Loading chart code on demand reduced the initial clinician portal JavaScript download by <strong>49%</strong>. These measures report different things: server response timing, SQL query counts and download size should not be conflated into one “page-load” metric.</p>
+</section>
+<section class="reveal"><h2>04 / Infrastructure and protection</h2>
+<p>I migrated the system to AWS using <strong>AWS CDK</strong> for repeatable infrastructure deployments across ECS Fargate, RDS, CloudFront and Bedrock. The setup supports one-command releases and six monitoring alerts, improving the maintainability of the environment as the project grows.</p>
+<p>Security work included AES-256 encryption of sensitive fields, two-step login, account lockout and audit logging, alongside dependency upgrades that reduced <strong>five known production dependency vulnerabilities to zero</strong> at the time of assessment. This is a specific security result, not a claim of complete security or HIPAA compliance.</p>
+</section>
+<div class="evidence-boundary"><h3>What this work supports—and what it does not</h3><p>This case study describes implemented engineering and local performance benchmarks. The AWS deployment and security controls do not, by themselves, establish HIPAA compliance, a signed BAA, real-patient adoption or clinically approved plan generation. The plan-validation workflow still requires further successful tests and human review.</p></div>
+<div class="evidence-refs"><h3>Next</h3><p>For interview discussions, the strongest evidence is the verified before-and-after synthetic API benchmark, the explainable AI review path, and the reproducible AWS infrastructure.</p><div class="evidence-actions"><a href="../index.html#monark-health">Professional Journey ↗</a><a href="health.html">Healthcare &amp; AI projects ↗</a><a href="../index.html#contact">Get in touch ↗</a></div></div>
+</article></div></div>
+</main>
+<footer class="site-footer"><div class="container foot-inner"><span>© 2026 Reshma Panibhate · Evidence before claims.</span><a href="../index.html">Back to the beginning ↑</a></div></footer>
+</body></html>
