@@ -7,6 +7,7 @@
 <meta property="og:title" content="Reshma Panibhate — Computer Vision & Robotics"><meta property="og:description" content="Research, field reliability, and work at the intersection of AI and the physical world.">
 <link rel="preload" as="image" href="assets/hero/portrait.webp"><link rel="preload" as="image" href="assets/hero/mountain-medallion.webp">
 <link rel="stylesheet" href="assets/site-v3.css?v=4"><link rel="stylesheet" href="assets/site-refinement.css?v=4"><link rel="stylesheet" href="assets/hero-arc.css?v=2"><link rel="stylesheet" href="assets/hero-motion.css?v=3"><link rel="stylesheet" href="assets/portfolio-polish.css?v=2">
+<link rel="stylesheet" href="assets/monark-experience.css?v=1">
 <link rel="stylesheet" href="assets/awards-compact.css?v=4">
 <link rel="stylesheet" href="assets/beyond-spin.css?v=2">
 <style>.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}</style>
@@ -68,14 +69,19 @@
         <details class="journey-detail"><summary>What I learned <span aria-hidden="true">↗</span></summary><p>Prototyping wearable hardware involves trade-offs in comfort, sensing, feasibility and reliability. This was a student community project, not a separate employer.</p></details>
       </div>
     </article>
-    <article class="journey-milestone journey-milestone--right reveal reveal-from-right">
+    <article class="journey-milestone journey-milestone--right reveal reveal-from-right" id="monark-health">
       <div class="journey-marker" aria-hidden="true"><span>02</span></div>
-      <div class="journey-card">
-        <div class="journey-card-top"><span class="journey-date">2026 — Present</span><span class="journey-category">Freelance engineering</span></div>
+      <div class="journey-card journey-card--hecos">
+        <div class="journey-card-top"><span class="journey-date">Jun 2026 — Present</span><span class="journey-category">Freelance · Full-Stack AI Engineer</span></div>
         <h3>Monark Health</h3>
-        <p class="journey-subtitle">Health Tracker · One client project, one role</p>
-        <p>I worked on a patient-facing health-tracking and care-planning product, connecting a React interface to a backend and AI-assisted workflows. The challenge was making the system useful, consistent and careful with sensitive data.</p>
-        <details class="journey-detail"><summary>What I built <span aria-hidden="true">↗</span></summary><p>React clinic portal and patient web app, Express / PostgreSQL services, validated care-plan generation, and security controls. Production launch remains pending BAA approval. “Health Tracker” and “Monark Health” refer to this same freelance work.</p></details>
+        <p class="journey-subtitle">HECOS · AI-Powered Clinic Wellness Platform · Health Tracker</p>
+        <ol class="journey-achievements">
+          <li><strong>Full-stack platform &amp; AI care planning.</strong> Built clinician and patient portals spanning <b>53 API endpoints and 14 data models</b> with React, TypeScript, Node.js, Express, PostgreSQL and Prisma. Integrated Claude to draft 90-day diet and exercise plans with rule-based safety checks, a secondary AI review and clinician approval.</li>
+          <li><strong>Measured performance improvements.</strong> Reduced patient-list API response time by <b>79%</b> and offline-sync response time by <b>91%</b> in controlled synthetic-data benchmarks; cut sync queries from <b>180 to 2</b> and the initial clinician portal JavaScript download by <b>49%</b>.</li>
+          <li><strong>AWS infrastructure &amp; security.</strong> Deployed the testing platform using AWS CDK, ECS Fargate, RDS, CloudFront and Bedrock with automated releases and six monitoring alerts. Added AES-256 encryption, two-step login and audit logs; resolved <b>five known production dependency vulnerabilities</b>.</li>
+        </ol>
+        <a class="journey-case-link" href="projects/hecos-health.html">Explore HECOS architecture, safeguards &amp; benchmarks <span aria-hidden="true">↗</span></a>
+        <p class="journey-status-note">Engineering/testing stage · No real patient rollout or clinically validated plan generation claimed · BAA approval pending.</p>
       </div>
     </article>
     <article class="journey-milestone journey-milestone--left reveal reveal-from-left">
