@@ -1,82 +1,35 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#17382e">
-<meta name="description" content="Explore four fields of work by Reshma Panibhate (Ray): robotics, computer vision, healthcare AI, and conservation & geospatial AI.">
-<title>Work — Reshma Panibhate (Ray)</title>
-<link rel="stylesheet" href="../assets/site-v3.css?v=4">
-<link rel="stylesheet" href="../assets/site-refinement.css?v=3">
-<link rel="stylesheet" href="../assets/coverflow-work.css?v=2">
-<script defer src="../assets/site-v3.js?v=2"></script>
-<script defer src="../assets/coverflow-work.js?v=1"></script>
-</head>
-<body class="work-coverflow-page">
-<a class="skip" href="#selected-projects">Skip to project categories</a>
-<header class="site-nav">
-  <div class="nav-inner">
-    <a class="nav-brand" href="../index.html">Reshma Panibhate <em>(Ray)</em></a>
-    <button class="menu-toggle" type="button" aria-controls="site-links" aria-expanded="false">Menu ☰</button>
-    <nav class="nav-links" id="site-links" aria-label="Main navigation">
-      <a href="index.html" aria-current="page">Work</a>
-      <a href="../index.html#experience">Journey</a>
-      <a href="../index.html#about">About</a>
-      <a href="../index.html#fieldnotes">Awards &amp; Beyond</a>
-      <a class="nav-cta" href="../index.html#contact">Let's talk ↗</a>
-    </nav>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#F3F0E8"><title>Work — Reshma Panibhate (Ray)</title><meta name="description" content="Case studies in applied AI, customer-centered product engineering, automation and research.">
+<link rel="stylesheet" href="../assets/site-v3.css?v=4"><link rel="stylesheet" href="../assets/editorial.css?v=1">
+<script defer src="../assets/site-v3.js?v=2"></script></head>
+<body class="editorial-work"><a class="skip" href="#main">Skip to content</a>
+<header class="site-nav editorial-nav"><div class="nav-inner"><a class="nav-brand" href="../index.html">Reshma Panibhate <em>(Ray)</em></a>
+<button class="menu-toggle" type="button" aria-controls="site-links" aria-expanded="false">Menu ☰</button>
+<nav id="site-links" class="nav-links" aria-label="Main navigation"><a href="index.html" aria-current="page">Work</a><a href="../index.html#experience">Journey</a><a href="../index.html#about">About</a><a href="../index.html#lab">Lab</a><a href="../assets/resume/Reshma_Panibhate_Resume_2027.pdf" target="_blank" rel="noopener">Résumé ↗</a><a href="../index.html#contact" class="nav-cta">Let's talk ↗</a></nav></div></header>
+<main id="main"><section class="work-page-hero" id="selected-projects"><div class="container"><a class="line-link" href="../index.html">← Home</a><p class="eyebrow">Case studies</p><h1>From questions<br><em>to useful solutions.</em></h1><p>Explore the problem, engineering decisions, evidence, and limitations behind each project.</p></div></section><section class="editorial-section work-page-cases"><div class="container"><div class="filter-row" aria-label="Filter featured case studies"><button class="filter-button" type="button" data-filter-button="all" aria-pressed="true">All case studies</button><button class="filter-button" type="button" data-filter-button="product" aria-pressed="false">Product &amp; automation</button><button class="filter-button" type="button" data-filter-button="ai" aria-pressed="false">Applied AI</button><button class="filter-button" type="button" data-filter-button="research" aria-pressed="false">Research</button></div>
+<article class="feature-case filter-item" data-work-category="ai product">
+  <div class="feature-copy"><div class="case-meta"><span>Monark Health</span><span class="status-dot">Deployed on clinic domain</span></div>
+  <h3>Care plans need more than an AI draft.</h3><p>HECOS connects clinicians and patients in a single wellness workflow. I built the two portals, review safeguards, and AWS deployment from the ground up.</p>
+  <div class="case-mini-meta">Full-stack development · AI systems · AWS</div><a class="line-link" href="hecos-health.html">Read the HECOS case study <span>↗</span></a></div>
+  <div class="system-card" aria-label="HECOS engineering overview">
+    <div class="system-top"><strong>HECOS</strong><span>System overview</span></div>
+    <div class="system-flow"><div><small>01 · Clinician</small><b>Profiles &amp; care plans</b></div><span class="flow-arrow">→</span><div><small>02 · AI + checks</small><b>Draft &amp; verify</b></div><span class="flow-arrow">→</span><div><small>03 · Approval</small><b>Patient access</b></div></div>
+    <div class="system-metrics"><div><b>54</b><small>API endpoints</small></div><div><b>117</b><small>Automated tests</small></div><div><b>8</b><small>Versioned releases</small></div></div>
+    <div class="system-benchmark"><span>Patient-list API · local synthetic-data median</span><div class="mini-bar"><span>Before</span><i style="--w:100%"></i><b>80.1 ms</b></div><div class="mini-bar after"><span>After</span><i style="--w:20.6%"></i><b>16.5 ms</b></div><small>Controlled benchmark, not patient adoption or clinical validation.</small></div>
   </div>
-</header>
-<main class="work-coverflow-main" id="selected-projects">
-  <section class="work-coverflow" aria-label="Explore my four fields of work">
-    <div class="coverflow-topline">
-      <h1 class="coverflow-eyebrow">FOUR FIELDS <span aria-hidden="true">/</span> ONE CURIOSITY</h1>
-      <span class="coverflow-topline-note">CHOOSE A FIELD TO EXPLORE <span aria-hidden="true">↗</span></span>
-    </div>
-    <div class="coverflow-shell" data-coverflow role="region" aria-roledescription="carousel" aria-label="Interactive project category coverflow" tabindex="0">
-      <div class="coverflow-stage" data-coverflow-stage>
-        <a class="coverflow-card coverflow-card--robotics" data-coverflow-card data-index="0" href="robotics.html" aria-label="Robotics &amp; Embedded AI projects">
-  <span class="coverflow-card-surface">
-    <span class="coverflow-card-meta"><span>01 / 04</span><span>PROJECTS <span aria-hidden="true">↗</span></span></span>
-    <span class="coverflow-card-art" aria-hidden="true"><img src="../assets/hero/robot-dog.png" alt="" width="1254" height="1254" decoding="async" fetchpriority="high"></span>
-    <span class="coverflow-card-body"><span class="coverflow-card-kicker">ROBOTICS / EMBODIED INTELLIGENCE</span><strong class="coverflow-card-title">Robotics &amp; Embedded AI</strong><span class="coverflow-card-description">Robots that perceive, navigate and act.</span><span class="coverflow-card-foot"><span>4 RESEARCH & ROBOTICS PROJECTS</span><span class="coverflow-open">EXPLORE <span aria-hidden="true">↗</span></span></span></span>
-  </span>
-</a>
-<a class="coverflow-card coverflow-card--vision" data-coverflow-card data-index="1" href="vision.html" aria-label="Computer Vision &amp; Applied AI projects">
-  <span class="coverflow-card-surface">
-    <span class="coverflow-card-meta"><span>02 / 04</span><span>PROJECTS <span aria-hidden="true">↗</span></span></span>
-    <span class="coverflow-card-art" aria-hidden="true"><img src="../assets/hero/deer.png" alt="" width="1254" height="1254" decoding="async" fetchpriority="high"></span>
-    <span class="coverflow-card-body"><span class="coverflow-card-kicker">PERCEPTION / EVALUATION</span><strong class="coverflow-card-title">Computer Vision &amp; Applied AI</strong><span class="coverflow-card-description">Seeing is only the start of understanding.</span><span class="coverflow-card-foot"><span>7 PROJECTS & EXPERIMENTS</span><span class="coverflow-open">EXPLORE <span aria-hidden="true">↗</span></span></span></span>
-  </span>
-</a>
-<a class="coverflow-card coverflow-card--health" data-coverflow-card data-index="2" href="health.html" aria-label="Healthcare, CV &amp; AI projects">
-  <span class="coverflow-card-surface">
-    <span class="coverflow-card-meta"><span>03 / 04</span><span>PROJECTS <span aria-hidden="true">↗</span></span></span>
-    <span class="coverflow-card-art" aria-hidden="true"><img src="../assets/hero/medical-monitor.png" alt="" width="1254" height="1254" decoding="async" fetchpriority="high"></span>
-    <span class="coverflow-card-body"><span class="coverflow-card-kicker">HEALTH / HUMAN-CENTERED TECH</span><strong class="coverflow-card-title">Healthcare, CV &amp; AI</strong><span class="coverflow-card-description">Useful technology starts with people.</span><span class="coverflow-card-foot"><span>6 PROJECTS + PROFESSIONAL EXPERIENCE</span><span class="coverflow-open">EXPLORE <span aria-hidden="true">↗</span></span></span></span>
-  </span>
-</a>
-<a class="coverflow-card coverflow-card--conservation" data-coverflow-card data-index="3" href="conservation.html" aria-label="Conservation &amp; Geospatial AI projects">
-  <span class="coverflow-card-surface">
-    <span class="coverflow-card-meta"><span>04 / 04</span><span>PROJECTS <span aria-hidden="true">↗</span></span></span>
-    <span class="coverflow-card-art" aria-hidden="true"><img src="../assets/hero/camera-trap.png" alt="" width="1254" height="1254" decoding="async" loading="lazy"></span>
-    <span class="coverflow-card-body"><span class="coverflow-card-kicker">ECOLOGY / EARTH OBSERVATION</span><strong class="coverflow-card-title">Conservation &amp; Geospatial AI</strong><span class="coverflow-card-description">Field reliability beyond the lab.</span><span class="coverflow-card-foot"><span>5 CONSERVATION & GIS PROJECTS</span><span class="coverflow-open">EXPLORE <span aria-hidden="true">↗</span></span></span></span>
-  </span>
-</a>
-      </div>
-    </div>
-    <div class="coverflow-toolbar" aria-label="Gallery navigation">
-      <button class="coverflow-arrow" type="button" data-coverflow-prev aria-label="Previous project category"><span aria-hidden="true">←</span></button>
-      <div class="coverflow-pagination" aria-label="Choose project category">
-        <button type="button" data-coverflow-dot="0" aria-label="Show Robotics &amp; Embedded AI">01</button>
-<button type="button" data-coverflow-dot="1" aria-label="Show Computer Vision &amp; Applied AI">02</button>
-<button type="button" data-coverflow-dot="2" aria-label="Show Healthcare, CV &amp; AI">03</button>
-<button type="button" data-coverflow-dot="3" aria-label="Show Conservation &amp; Geospatial AI">04</button>
-      </div>
-      <button class="coverflow-arrow" type="button" data-coverflow-next aria-label="Next project category"><span aria-hidden="true">→</span></button>
-      <p class="coverflow-instruction">CLICK A SIDE CARD TO SELECT · CLICK CENTER TO OPEN · DRAG OR USE ← →</p>
-    </div>
-  </section>
-</main>
-</body>
-</html>
+</article>
+<div class="case-grid">
+<article class="editorial-case filter-item" data-work-category="research">
+  <div class="case-visual research-visual"><div><span>Eye-tracking research · ASU</span><strong>120 <em>Hz</em></strong><small>Tobii gaze sampling</small></div><div class="signal-flow"><span>Raw gaze</span><span>Quality checks</span><span>Region analysis</span><span>Reporting</span></div></div>
+  <div class="case-meta"><span>Research assistant</span><span>Ongoing</span></div><h3>Turning human behavior into usable research data.</h3><p>Reproducible gaze-analysis workflows for the Adidas midsole study, and ongoing support for MindSigns head-impact research.</p><a class="line-link" href="asu-research.html">Explore the research <span>↗</span></a>
+</article>
+<article class="editorial-case filter-item" data-work-category="ai product">
+  <div class="case-visual market-visual"><span>Market intelligence workflow</span><div class="market-steps"><div><b>01</b><span>Collect</span></div><div><b>02</b><span>Structure</span></div><div><b>03</b><span>Synthesize</span></div></div><div class="market-outputs"><strong>Trend discovery</strong><strong>Competitor research</strong></div><small>n8n · LLM-assisted reports</small></div>
+  <div class="case-meta"><span>Wayfair / Extern</span><span>Externship</span></div><h3>From scattered signals to usable decisions.</h3><p>AI-assisted retail research workflows that collect, compare, and synthesize product and market signals into readable reports.</p><a class="line-link" href="wayfair-agents.html">Read the automation case <span>↗</span></a>
+</article>
+<article class="editorial-case filter-item" data-work-category="research ai">
+  <div class="case-visual evidence-visual"><img src="../assets/evidence/camera/p5_split_comparison_full.png" alt="Original camera-trap study comparison of classifier performance across evaluation splits" loading="lazy"><span>Original experiment figure</span></div>
+  <div class="case-meta"><span>Conservation AI</span><span>Research</span></div><h3>Does a classifier recognize the animal—or the camera?</h3><p>Testing model generalization on unseen camera locations, and evaluating preprocessing alternatives rather than trusting a single accuracy score.</p><a class="line-link" href="camera-trap-location-shift.html">Explore the experiment <span>↗</span></a>
+</article>
+</div></div></section><section id="lab" class="editorial-section lab-section"><div class="container"><div class="editorial-heading"><div><p class="eyebrow">Full project archive</p><h2>Explore by field.</h2></div><p>Every existing research project, prototype and technical experiment is still available here.</p></div><div class="lab-grid"><a class="lab-card" href="robotics.html"><img src="../assets/hero/robot-dog.webp" alt="" loading="lazy"><div><h3>Robotics</h3><p>Perception, navigation and embodied intelligence.</p></div><span aria-hidden="true">↗</span></a><a class="lab-card" href="vision.html"><img src="../assets/hero/deer.webp" alt="" loading="lazy"><div><h3>Computer vision</h3><p>Applied perception, evaluation and AI.</p></div><span aria-hidden="true">↗</span></a><a class="lab-card" href="health.html"><img src="../assets/hero/medical-monitor.webp" alt="" loading="lazy"><div><h3>Healthcare AI</h3><p>Technology that fits human workflows.</p></div><span aria-hidden="true">↗</span></a><a class="lab-card" href="conservation.html"><img src="../assets/hero/camera-trap.webp" alt="" loading="lazy"><div><h3>Conservation</h3><p>AI that works beyond the lab.</p></div><span aria-hidden="true">↗</span></a></div></div></section></main><footer class="site-footer"><div class="container foot-inner"><span>© 2027 Reshma Panibhate</span><a href="../index.html">Back to home ↑</a></div></footer></body></html>
